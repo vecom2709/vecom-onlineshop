@@ -37,7 +37,7 @@
   "Fünf Erzeugnisse": "Cinque prodotti",
 
   /* ---- Siegel ---- */
-  "Ernte 2025": "Raccolto 2025",
+  "Ernte 2026": "Raccolto 2026",
   "Nur 2-jährige Ernte": "Raccolto solo ogni due anni",
   "Geschenkfertig": "Pronto da regalare",
   "g.g.A.": "IGP",
@@ -71,8 +71,8 @@
     "Asciugato da vento e sole, macinato grosso. Minerale, non soltanto salato.",
   "Ganze Rispen, luftgetrocknet. Zwischen den Fingern zerrieben ergibt das eine ganz andere Wolke als Streugewürz.":
     "Mazzetti interi, essiccati all’aria. Sfregato fra le dita sprigiona tutt’altro profumo di una spezia già macinata.",
-  "Olivenöl 250 ml, Zitronenmarmelade, Pistaziencreme, Kapern und Oregano in der Holzkiste.":
-    "Olio d’oliva 250 ml, marmellata di limoni, crema di pistacchio, capperi e origano in cassetta di legno.",
+  "Olivenöl 500 ml, Zitronenmarmelade, Pistaziencreme, Kapern und Oregano in der Holzkiste.":
+    "Olio d’oliva 500 ml, marmellata di limoni, crema di pistacchio, capperi e origano in cassetta di legno.",
 
   /* ---- Langtexte ---- */
   "Die Nocellara del Belice wird Mitte Oktober bei beginnender Reife gepflückt und innerhalb von vier Stunden kalt gepresst. Das ergibt ein Öl mit viel Polyphenolen: es kratzt im Hals, und genau das gehört dazu. Zu Tomaten, Bohnen, gegrilltem Fisch und zum Schluss über die Suppe.":
@@ -107,6 +107,7 @@
     "La nostra selezione per chi la Sicilia non ce l’ha ancora in dispensa. In una cassetta di legno con paglia di legno, con una scheda su origine e produttore di ogni vasetto. Su richiesta aggiungiamo un biglietto scritto a mano: basta indicare il testo nel campo note dell’ordine.",
 
   /* ---- Datenblatt: Schlüssel ---- */
+  "Ernte": "Raccolta",
   "Abtropfgewicht": "Peso sgocciolato",
   "Allergene": "Allergeni",
   "Fruchtanteil": "Percentuale di frutta",
@@ -115,6 +116,8 @@
   "Zubereitung": "Preparazione",
 
   /* ---- Datenblatt: Werte ---- */
+  "Oktober 2026, kalt gepresst": "Ottobre 2026, spremuto a freddo",
+  "November 2026, kalt gepresst": "Novembre 2026, spremuto a freddo",
   "100 % Olivenöl der Sorte Nocellara del Belice": "100 % olio d’oliva varietà Nocellara del Belìce",
   "100 % Olivenöl der Sorte Biancolilla": "100 % olio d’oliva varietà Biancolilla",
   "100 % Mandeln, Sorte Pizzuta": "100 % mandorle, varietà Pizzuta",
@@ -152,8 +155,8 @@
   "ca. 2,1 kg": "ca. 2,1 kg",
   "Mit Holzwolle gepolstert, auf Wunsch mit Grußkarte":
     "Imbottita con paglia di legno, su richiesta con biglietto",
-  "Olivenöl Biancolilla 250 ml, Zitronenmarmelade 340 g, Pistaziencreme 190 g, Kapern 100 g, Oregano 30 g":
-    "Olio Biancolilla 250 ml, marmellata di limoni 340 g, crema di pistacchio 190 g, capperi 100 g, origano 30 g",
+  "Olivenöl Biancolilla 500 ml, Zitronenmarmelade 340 g, Pistaziencreme 190 g, Kapern 100 g, Oregano 30 g":
+    "Olio Biancolilla 500 ml, marmellata di limoni 340 g, crema di pistacchio 190 g, capperi 100 g, origano 30 g",
   "Sammlung Zafferana Etnea": "Raccolta Zafferana Etnea",
   "Frantoio Sciacca, Agrigento": "Frantoio Sciacca, Agrigento",
   "Cantina Buccheri, Noto": "Cantina Buccheri, Noto",

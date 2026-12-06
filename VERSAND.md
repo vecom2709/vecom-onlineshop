@@ -25,6 +25,12 @@ ausdrücklich, was los ist, statt nur eine Zahl zu zeigen:
 > Warenwert erreicht — aber 11,4 kg passen nicht in ein Paket.
 > 2 Pakete à 14,95 €.
 
+Seit die Nocellara in der Literflasche kommt (1,60 kg), trifft das
+jede größere Ölbestellung: Acht Flaschen überschreiten mit 199,20 €
+zwar den Warenwert, wiegen aber 12,80 kg. Eine Bestellung aus reinen
+Literflaschen wird damit nie versandfrei — sie erreicht die 199 € erst
+bei einem Gewicht, das in kein einziges Paket mehr passt.
+
 Wenn das auf Dauer stört, gibt es zwei Auswege: die Befreiung auch für
 das erste Paket schwerer Bestellungen gelten lassen (dann kostet die
 11,4-kg-Bestellung 14,95 € statt 29,90 €), oder die Gewichtsgrenze
@@ -56,13 +62,13 @@ plus Anteil Umkarton:
 
 | Produkt | kg | Produkt | kg |
 |---|---|---|---|
-| Olivenöl Nocellara 500 ml | 0,95 | Oliven 314 ml | 0,60 |
-| Olivenöl Biancolilla 250 ml | 0,55 | Kapern 100 g | 0,28 |
+| Olivenöl Nocellara 1 l | 1,60 | Oliven 314 ml | 0,60 |
+| Olivenöl Biancolilla 500 ml | 0,95 | Kapern 100 g | 0,28 |
 | Weinessig 500 ml | 0,95 | Tomaten 280 g | 0,55 |
 | Zitronenmarmelade 340 g | 0,62 | Pesto 190 g | 0,40 |
 | Blutorangen-Konfitüre 340 g | 0,62 | Meersalz 500 g | 0,56 |
 | Pistaziencreme 200 g | 0,42 | Oregano 30 g | 0,06 |
-| Zagara-Honig 250 g | 0,50 | Geschenkkiste | 2,60 |
+| Zagara-Honig 250 g | 0,50 | Geschenkkiste | 3,00 |
 | Mandeln 250 g | 0,30 | | |
 
 **Diese Werte sind geschätzt.** Sie stimmen in der Größenordnung, aber
@@ -81,8 +87,8 @@ Geprüfte Fälle (Stand der letzten Prüfung):
 
 | Warenkorb | Wert | Gewicht | Pakete | Versand |
 |---|---|---|---|---|
-| 1 Olivenöl | 24,90 € | 0,95 kg | 1 | 14,95 € |
-| 2 Geschenkkisten | 118,00 € | 5,20 kg | 1 | 14,95 € |
-| 3 Kisten + 1 Olivenöl | 201,90 € | 8,75 kg | 1 | **0,00 €** |
-| 4 Geschenkkisten | 236,00 € | 10,40 kg | 2 | 29,90 € |
-| 3 Kisten + Öl, Schweiz | 201,90 € | 8,75 kg | 1 | 14,95 € |
+| 1 Olivenöl Nocellara (1 l) | 24,90 € | 1,60 kg | 1 | 14,95 € |
+| 2 Geschenkkisten | 118,00 € | 6,00 kg | 1 | 14,95 € |
+| 3 Kisten + 1 Olivenöl (1 l) | 201,90 € | 10,60 kg | 2 | 29,90 € |
+| 4 Geschenkkisten | 236,00 € | 12,00 kg | 2 | 29,90 € |
+| 8 Olivenöl Nocellara (1 l) | 199,20 € | 12,80 kg | 2 | 29,90 € |

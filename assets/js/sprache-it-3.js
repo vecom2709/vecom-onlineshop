@@ -22,7 +22,7 @@
   "Seite nicht gefunden | VECOM Onlineshop": "Pagina non trovata | VECOM Negozio online",
 
   /* ---- Startseite ---- */
-  "Das Sortiment · Ernte 2025/26": "L’assortimento · Raccolto 2025/26",
+  "Das Sortiment · Ernte 2026/27": "L’assortimento · Raccolto 2026/27",
   "Sortiment ansehen": "Vedi l’assortimento",
   "Zum Sortiment": "All’assortimento",
   "Zum Erzeugnis": "Al prodotto",

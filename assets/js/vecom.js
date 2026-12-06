@@ -14,17 +14,18 @@ const CATS = [
 ];
 
 const P = [
-  {id:"olio-noc", cat:"oel", shape:"bottle", name:"Natives Olivenöl Extra – Nocellara", origin:"Valle del Belice", price:24.90, amount:500, unit:"ml", kg:0.95,
-   badge:"Ernte 2025", badgeGold:true, fill:"#C9B33A", accent:"#46551F",
+  {id:"olio-noc", cat:"oel", shape:"bottle", name:"Natives Olivenöl Extra – Nocellara", origin:"Valle del Belice", price:24.90, amount:1000, unit:"ml", kg:1.60,
+   badge:"Ernte 2026", badgeGold:true, fill:"#C9B33A", accent:"#46551F",
    desc:"Grasig, mit Artischocke und einer klaren Schärfe im Abgang. Das Alltagsöl für alles, was roh serviert wird.",
    long:"Die Nocellara del Belice wird Mitte Oktober bei beginnender Reife gepflückt und innerhalb von vier Stunden kalt gepresst. Das ergibt ein Öl mit viel Polyphenolen: es kratzt im Hals, und genau das gehört dazu. Zu Tomaten, Bohnen, gegrilltem Fisch und zum Schluss über die Suppe.",
-   specs:{"Zutaten":"100 % Olivenöl der Sorte Nocellara del Belice","Erzeuger":"Az. Agr. Lo Bue, Castelvetrano","Säuregehalt":"0,21 %","Haltbarkeit":"18 Monate ab Abfüllung"}},
+   specs:{"Zutaten":"100 % Olivenöl der Sorte Nocellara del Belice","Erzeuger":"Az. Agr. Lo Bue, Castelvetrano","Säuregehalt":"0,21 %","Ernte":"Oktober 2026, kalt gepresst","Haltbarkeit":"18 Monate ab Abfüllung"}},
 
-  {id:"olio-bia", cat:"oel", shape:"bottle", name:"Natives Olivenöl Extra – Biancolilla", origin:"Agrigento", price:14.90, amount:250, unit:"ml", kg:0.55,
+  {id:"olio-bia", cat:"oel", shape:"bottle", name:"Natives Olivenöl Extra – Biancolilla", origin:"Agrigento", price:14.90, amount:500, unit:"ml", kg:0.95,
+   badge:"Ernte 2026", badgeGold:true,
    fill:"#D7C455", accent:"#7A8B4A",
    desc:"Milder als die Nocellara, mit Mandel und reifer Tomate. Für Menschen, denen scharfes Öl zu viel ist.",
    long:"Biancolilla ist die alte Hausolive Westsiziliens. Spät geerntet, sanft gepresst, sehr niedrige Bitterkeit. Passt zu Blattsalaten, Ricotta, Zitrusfrüchten und zum Backen.",
-   specs:{"Zutaten":"100 % Olivenöl der Sorte Biancolilla","Erzeuger":"Frantoio Sciacca, Agrigento","Säuregehalt":"0,28 %","Haltbarkeit":"18 Monate ab Abfüllung"}},
+   specs:{"Zutaten":"100 % Olivenöl der Sorte Biancolilla","Erzeuger":"Frantoio Sciacca, Agrigento","Säuregehalt":"0,28 %","Ernte":"November 2026, kalt gepresst","Haltbarkeit":"18 Monate ab Abfüllung"}},
 
   {id:"aceto", cat:"oel", shape:"bottle", name:"Weinessig aus Nero d’Avola", origin:"Val di Noto", price:11.20, amount:500, unit:"ml", kg:0.95,
    fill:"#7A2E28", accent:"#4A2C17",
@@ -98,11 +99,11 @@ const P = [
    long:"Wilder Oregano wird im Juli bei voller Blüte geschnitten und im Schatten getrocknet. Wir lassen die Rispen ganz, weil gemahlener Oregano sein Öl innerhalb weniger Wochen verliert. Für Tomatensalat, Pizza, gegrilltes Gemüse.",
    specs:{"Zutaten":"100 % wilder Oregano, ganze Rispen","Erzeuger":"Sammlung Zafferana Etnea","Ernte":"Juli 2025","Haltbarkeit":"24 Monate"}},
 
-  {id:"box", cat:"geschenke", shape:"crate", name:"Geschenkkiste „Piccola Sicilia“", origin:"Fünf Erzeugnisse", price:59.00, amount:1, unit:"St", kg:2.6,
+  {id:"box", cat:"geschenke", shape:"crate", name:"Geschenkkiste „Piccola Sicilia“", origin:"Fünf Erzeugnisse", price:59.00, amount:1, unit:"St", kg:3.00,
    badge:"Geschenkfertig", badgeGold:true, fill:"#B98B52", accent:"#46551F",
-   desc:"Olivenöl 250 ml, Zitronenmarmelade, Pistaziencreme, Kapern und Oregano in der Holzkiste.",
+   desc:"Olivenöl 500 ml, Zitronenmarmelade, Pistaziencreme, Kapern und Oregano in der Holzkiste.",
    long:"Unsere Auswahl für alle, die Sizilien noch nicht im Schrank haben. In einer Holzkiste mit Holzwolle, dazu eine Karte mit Herkunft und Erzeuger jedes Glases. Auf Wunsch legen wir eine handgeschriebene Grußkarte bei — schreiben Sie den Text einfach ins Bemerkungsfeld der Bestellung.",
-   specs:{"Inhalt":"Olivenöl Biancolilla 250 ml, Zitronenmarmelade 340 g, Pistaziencreme 190 g, Kapern 100 g, Oregano 30 g","Verpackung":"Holzkiste 30 × 20 × 12 cm","Gewicht":"ca. 2,1 kg","Hinweis":"Mit Holzwolle gepolstert, auf Wunsch mit Grußkarte"}}
+   specs:{"Inhalt":"Olivenöl Biancolilla 500 ml, Zitronenmarmelade 340 g, Pistaziencreme 190 g, Kapern 100 g, Oregano 30 g","Verpackung":"Holzkiste 30 × 20 × 12 cm","Gewicht":"ca. 2,1 kg","Hinweis":"Mit Holzwolle gepolstert, auf Wunsch mit Grußkarte"}}
 ];
 
 /* ============================================================
@@ -158,7 +159,12 @@ function basePrice(p){
   const u   = p.unit === "g" ? "kg" : "l";
   return `${eur(p.price / p.amount * per)} / ${u}`;
 }
-const amountLabel = p => p.unit === "St" ? "1 Kiste" : `${p.amount} ${p.unit}`;
+/* 1000 ml heisst auf der Flasche 1 Liter. Die Rechnung bleibt in
+   Millilitern, damit basePrice() weiter stimmt — nur die Anzeige
+   wird umgeschrieben. */
+const amountLabel = p => p.unit === "St" ? "1 Kiste"
+  : (p.unit === "ml" && p.amount % 1000 === 0) ? `${p.amount / 1000} l`
+  : `${p.amount} ${p.unit}`;
 
 /* ============================================================
    4 — Zustand
