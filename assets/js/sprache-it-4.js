@@ -164,3 +164,38 @@
   "Die gelb markierten Felder müssen vor dem Livegang durch die echten Unternehmensdaten ersetzt werden. Ein unvollständiges Impressum ist abmahnfähig.":
     "I campi evidenziati in giallo vanno sostituiti con i dati reali dell’azienda prima della messa online. Dati societari incompleti espongono a contestazioni."
 });
+
+/* Nachtrag: Rechtstexte mit den Firmendaten von Vecom Design.
+   Namen, Anschrift und Nummern bleiben, nur die Beschriftungen wechseln. */
+(window.VECOM_IT = window.VECOM_IT || []).push({
+  "Anbieter": "Venditore",
+  "Angaben gemäß § 5 DDG und Art. 7 D.Lgs. 70/2003": "Informazioni ai sensi del § 5 DDG e dell’art. 7 D.Lgs. 70/2003",
+  "Inhaber: Uwe Vetter": "Titolare: Uwe Vetter",
+  "Italien": "Italia",
+  "Telefon und WhatsApp": "Telefono e WhatsApp",
+  "Telefon und WhatsApp: +39 380 190 7017": "Telefono e WhatsApp: +39 380 190 7017",
+  "Steuerangaben": "Dati fiscali",
+  "USt-IdNr.: IT03187630847": "Partita IVA UE: IT03187630847",
+  "Hosting": "Hosting",
+  "Verbraucherstreitbeilegung": "Risoluzione delle controversie dei consumatori",
+  "Verantwortlicher Lebensmittelunternehmer im Sinne der LMIV: Vecom Design, Inhaber Uwe Vetter, Anschrift wie oben.":
+    "Operatore del settore alimentare responsabile ai sensi del Reg. (UE) 1169/2011: Vecom Design, titolare Uwe Vetter, indirizzo come sopra.",
+  "ALL-INKL.COM – Neue Medien Münnich (René Münnich), Hauptstraße 68, 02742 Friedersdorf, Deutschland":
+    "ALL-INKL.COM – Neue Medien Münnich (René Münnich), Hauptstraße 68, 02742 Friedersdorf, Germania",
+  "Vecom Design, Inhaber Uwe Vetter, Via D’Ascoli 25, 92021 Aragona (AG), Italien":
+    "Vecom Design, titolare Uwe Vetter, Via D’Ascoli 25, 92021 Aragona (AG), Italia",
+  "Beschwerderecht bei der zuständigen Aufsichtsbehörde, in Italien beim Garante per la protezione dei dati personali.":
+    "Diritto di reclamo all’autorità di controllo competente, in Italia il Garante per la protezione dei dati personali.",
+  "Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Beschwerderecht bei der zuständigen Aufsichtsbehörde, in Italien beim Garante per la protezione dei dati personali.":
+    "Accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Diritto di reclamo all’autorità di controllo competente, in Italia il Garante per la protezione dei dati personali.",
+  "Fragen zur Bestellung, zu unseren Erzeugnissen oder zur Zubereitung beantworten wir gern.":
+    "Rispondiamo volentieri a domande sull’ordine, sui nostri prodotti o sulla preparazione.",
+  "info@vecom-shop.it — Antwort in der Regel innerhalb eines Werktags.":
+    "info@vecom-shop.it — di norma rispondiamo entro un giorno lavorativo.",
+  "Für alle Bestellungen über diesen Onlineshop gelten die nachfolgenden Bedingungen. Vertragspartner ist Vecom Design, Inhaber Uwe Vetter, Via D’Ascoli 25, 92021 Aragona (AG), Italien.":
+    "A tutti gli ordini effettuati tramite questo negozio online si applicano le condizioni seguenti. La controparte contrattuale è Vecom Design, titolare Uwe Vetter, Via D’Ascoli 25, 92021 Aragona (AG), Italia.",
+  "Sollte trotzdem etwas zu Bruch gehen: fotografieren, an info@vecom-shop.it senden, wir liefern kostenfrei nach.":
+    "Se qualcosa dovesse comunque rompersi: fotografa e invia a info@vecom-shop.it, rispediamo gratuitamente.",
+  "Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.":
+    "Non siamo obbligati né disponibili a partecipare a procedure di risoluzione delle controversie davanti a un organismo di conciliazione per i consumatori."
+});

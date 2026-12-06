@@ -44,8 +44,8 @@
   "Die Menschen, bei denen wir einkaufen.": "Le persone da cui compriamo.",
   "Alles, was hier steht, hat einen Ort und einen Namen.":
     "Tutto ciò che trovi qui ha un luogo e un nome.",
-  "Wir kaufen dort ein, wo geerntet wird: bei zwölf Familienbetrieben zwischen Trapani und Bronte. Kein Zwischenhandel, keine Aromen, keine Eile.":
-    "Compriamo dove si raccoglie: da dodici aziende familiari fra Trapani e Bronte. Nessun intermediario, nessun aroma aggiunto, nessuna fretta.",
+  "Wir kaufen dort ein, wo geerntet wird: bei kleinen Familienbetrieben zwischen Trapani und Bronte. Kein Zwischenhandel, keine Aromen, keine Eile.":
+    "Compriamo dove si raccoglie: da piccole aziende familiari fra Trapani e Bronte. Nessun intermediario, nessun aroma aggiunto, nessuna fretta.",
   "Wir listen nur, was wir selbst vor Ort probiert haben. Läuft eine Charge aus, bleibt der Platz leer, bis die nächste Ernte da ist.":
     "Mettiamo in catalogo solo ciò che abbiamo assaggiato sul posto. Se una partita finisce, lo spazio resta vuoto fino al raccolto successivo.",
   "Zwischen dem Baum und Ihrem Küchentisch stehen bei uns drei Stationen: der Betrieb, die Mühle oder Küche vor Ort, unser Lager. Wir mischen keine Chargen, um einen gleichbleibenden Geschmack zu erzwingen — ein kühler Frühling schmeckt anders als ein heißer, und das darf man merken.":
@@ -67,7 +67,8 @@
   "Herkünfte": "Origini",
   "Betriebe": "Aziende",
   "Zwölf Betriebe": "Dodici aziende",
-  "Zwölf Betriebe · vier Herkünfte": "Dodici aziende · quattro origini",
+  "Vier Herkünfte · Ernte 2026": "Quattro origini · Raccolto 2026",
+  "Erzeugnisse": "Prodotti",
   "Werktage Versand": "Giorni lavorativi di spedizione",
   "versandfrei": "spedizione gratuita",
   "in Gläsern": "chiusa",

@@ -6,6 +6,9 @@ AddDefaultCharset UTF-8
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Die Erzeugerseiten sind vorerst herausgenommen. Sie liegen noch auf
+  # dem Webspace; ihre Adressen fuehren zur Startseite statt ins Leere.
+  RewriteRule ^erzeuger(-[a-z0-9-]+)?\.html$ https://www.vecom-shop.it/ [R=301,L]
   # Immer verschlüsselt, immer mit www — eine Adresse, ein Zertifikat.
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^vecom-shop\.it$ [NC]

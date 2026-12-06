@@ -242,6 +242,17 @@ WCAG lässt die Unterschreitung genau dafür zu. `quelle/gesamtlauf.py`
 weist die Punkte deshalb getrennt aus, damit sie keine echten Befunde
 verdecken.
 
+## Erzeuger vorerst herausgenommen
+
+Seit 6.12.2026 sind die zwölf Erzeugerseiten, der Menüpunkt und die
+Erzeugerangaben in den Datenblättern entfernt. Beim Olivenöl stehen
+jetzt Uwe Vetter & Teresa Ceresi. Die alten Seiten liegen in der
+Git-Historie (Stand vor dem Commit „Erzeuger vorerst heraus“) und
+lassen sich mit `git checkout <commit> -- erzeuger*.html` zurückholen;
+die Seekarte dazu baut `quelle/seekarte.py` aus `quelle/kueste.json`.
+Auf dem Webspace leitet die `.htaccess` die alten Adressen auf die
+Startseite um.
+
 ## Was offen ist
 
 - Die Versandgewichte sind geschätzt. Echte Wiegewerte gehören in
